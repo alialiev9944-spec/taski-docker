@@ -10,6 +10,8 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['localhost', '127.0.0.1', '89.169.145.88', 'thingshost.hopto.org']
 
+CSRF_TRUSTED_ORIGINS = ['https://thingshost.hopto.org']
+
 
 # Application definition
 
